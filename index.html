@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderlust - Explore the World</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="#" class="logo">Wanderlust</a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button class="btn-book">Book Now</button>
+        </div>
+        <button class="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Discover Amazing Places</h1>
+        <p>
+          Explore the world's most breathtaking destinations with our expertly
+          crafted travel experiences.
+        </p>
+        <div class="search-box">
+          <input type="text" placeholder="Where do you want to go?" />
+          <input type="date" placeholder="Check-in" />
+          <input type="date" placeholder="Check-out" />
+          <select>
+            <option>Travelers</option>
+            <option>1 Traveler</option>
+            <option>2 Travelers</option>
+            <option>3+ Travelers</option>
+          </select>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <h2>Popular Destinations</h2>
+        <p class="section-subtitle">
+          Explore our most sought-after travel destinations
+        </p>
+        <div class="destinations-grid">
+          <!-- Destinations will be populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+      <div class="container">
+        <h2>Travel Packages</h2>
+        <p class="section-subtitle">
+          All-inclusive packages for the perfect getaway
+        </p>
+        <div class="packages-grid">
+          <!-- Packages will be populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Why Choose Wanderlust?</h2>
+            <p>
+              With over 15 years of experience in creating unforgettable travel
+              experiences, we pride ourselves on delivering exceptional service
+              and carefully curated journeys.
+            </p>
+            <div class="features">
+              <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Safe Travel</h3>
+                <p>Your safety is our top priority</p>
+              </div>
+              <div class="feature">
+                <i class="fas fa-handshake"></i>
+                <h3>Best Price</h3>
+                <p>Guaranteed best prices</p>
+              </div>
+              <div class="feature">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Round-the-clock assistance</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Travel Experience"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h2>Traveler Stories</h2>
+        <div class="testimonial-slider">
+          <div class="testimonial active">
+            <p>
+              "The best travel experience I've ever had! Everything was
+              perfectly organized."
+            </p>
+            <h4>Sarah Johnson</h4>
+            <span>Bali, Indonesia</span>
+          </div>
+          <div class="testimonial">
+            <p>
+              "Excellent service and attention to detail. Will definitely book
+              again!"
+            </p>
+            <h4>Michael Chen</h4>
+            <span>Swiss Alps</span>
+          </div>
+          <div class="testimonial">
+            <p>
+              "Memorable trip with seamless arrangements. Highly recommended!"
+            </p>
+            <h4>Emma Wilson</h4>
+            <span>Santorini, Greece</span>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="slider-btn next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <div class="contact-content">
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>123 Travel Street, Wander City, WC 10001</p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <p>+1 (555) 123-4567</p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <p>info@wanderlust.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Wanderlust</h3>
+            <p>Creating unforgettable travel experiences since 2008.</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#about">About Us</a>
+          </div>
+          <div class="footer-section">
+            <h4>Services</h4>
+            <a href="#">Flight Booking</a>
+            <a href="#">Hotel Reservations</a>
+            <a href="#">Tour Packages</a>
+            <a href="#">Travel Insurance</a>
+          </div>
+          <div class="footer-section">
+            <h4>Newsletter</h4>
+            <p>Subscribe for travel deals and tips</p>
+            <div class="newsletter">
+              <input type="email" placeholder="Your email" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Wanderlust. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Book Your Trip</h2>
+        <form id="bookingForm">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <select required>
+            <option value="">Select Destination</option>
+            <option>Bali, Indonesia</option>
+            <option>Swiss Alps</option>
+            <option>Santorini, Greece</option>
+            <option>Kyoto, Japan</option>
+          </select>
+          <input type="date" placeholder="Travel Date" required />
+          <button type="submit" class="btn-submit">Submit Booking</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
